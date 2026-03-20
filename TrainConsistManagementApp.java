@@ -3,23 +3,36 @@
  * MAIN CLASS - TrainConsistManagementApp
  * =====================================================
  *
- * Use Case 1: Initialize Train and Display Consist Summary
+ * Use Case 5: Preserve Insertion Order of Bogies (LinkedHashSet)
  *
- * @author gamya222
- * @version 1.0
+ * @author gamya222javac
+ * @version 5.0
  */
 
-import java.util.ArrayList;
-import java.util.List;
+import java.util.LinkedHashSet;
+import java.util.Set;
 
 public class TrainConsistManagementApp {
 
     public static void main(String[] args) {
+
         System.out.println("======================================");
-        System.out.println("   Train Consist Management App   ");
+        System.out.println(" UC5 - Preserve Insertion Order of Bogies ");
         System.out.println("======================================");
-        List<String> bogies = new ArrayList<>();
-        System.out.println("Train initialized successfully.");
-        System.out.println("Initial number of bogies: " + bogies.size());
+
+        Set<String> formation = new LinkedHashSet<>();
+
+        formation.add("Engine");
+        formation.add("Sleeper");
+        formation.add("AC");
+        formation.add("Cargo");
+        formation.add("Guard");
+
+        formation.add("AC");
+
+        System.out.println("Final Train Formation:");
+        for (String bogie : formation) {
+            System.out.println(bogie);
+        }
     }
 }
