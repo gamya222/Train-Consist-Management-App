@@ -3,23 +3,32 @@
  * MAIN CLASS - TrainConsistManagementApp
  * =====================================================
  *
- * Use Case 1: Initialize Train and Display Consist Summary
+ * Use Case 3: Track Unique Bogie IDs (HashSet)
  *
  * @author gamya222
- * @version 1.0
+ * @version 3.0
  */
 
-import java.util.ArrayList;
-import java.util.List;
+import java.util.HashSet;
+import java.util.Set;
 
 public class TrainConsistManagementApp {
 
     public static void main(String[] args) {
+
         System.out.println("======================================");
-        System.out.println("   Train Consist Management App   ");
+        System.out.println(" UC3 - Track Unique Bogie IDs ");
         System.out.println("======================================");
-        List<String> bogies = new ArrayList<>();
-        System.out.println("Train initialized successfully.");
-        System.out.println("Initial number of bogies: " + bogies.size());
+        Set<String> bogies = new HashSet<>();
+        bogies.add("BG101");
+        bogies.add("BG102");
+        bogies.add("BG103");
+        bogies.add("BG104");
+        bogies.add("BG101");
+        bogies.add("BG102");
+        System.out.println("Unique Bogie IDs:");
+        for (String b : bogies) {
+            System.out.println(b);
+        }
     }
 }
