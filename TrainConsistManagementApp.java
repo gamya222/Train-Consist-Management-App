@@ -3,23 +3,32 @@
  * MAIN CLASS - TrainConsistManagementApp
  * =====================================================
  *
- * Use Case 1: Initialize Train and Display Consist Summary
+ * Use Case 6: Map Bogie to Capacity (HashMap)
  *
  * @author gamya222
- * @version 1.0
+ * @version 6.0
  */
 
-import java.util.ArrayList;
-import java.util.List;
+import java.util.HashMap;
+import java.util.Map;
 
 public class TrainConsistManagementApp {
 
     public static void main(String[] args) {
+
         System.out.println("======================================");
-        System.out.println("   Train Consist Management App   ");
+        System.out.println(" UC6 - Map Bogie to Capacity ");
         System.out.println("======================================");
-        List<String> bogies = new ArrayList<>();
-        System.out.println("Train initialized successfully.");
-        System.out.println("Initial number of bogies: " + bogies.size());
+
+        Map<String, Integer> capacityMap = new HashMap<>();
+        capacityMap.put("Sleeper", 72);
+        capacityMap.put("AC", 50);
+        capacityMap.put("General", 100);
+        capacityMap.put("Cargo", 200);
+
+        System.out.println("Bogie Capacities:");
+        for (Map.Entry<String, Integer> entry : capacityMap.entrySet()) {
+            System.out.println(entry.getKey() + " → " + entry.getValue());
+        }
     }
 }
