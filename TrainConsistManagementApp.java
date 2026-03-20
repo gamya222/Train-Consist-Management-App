@@ -3,10 +3,9 @@
  * MAIN CLASS - TrainConsistManagementApp
  * =====================================================
  *
- * Use Case 1: Initialize Train and Display Consist Summary
+ * Use Case 2: Add Passenger Bogies to Train
  *
  * @author gamya222
- * @version 1.0
  */
 
 import java.util.ArrayList;
@@ -15,11 +14,19 @@ import java.util.List;
 public class TrainConsistManagementApp {
 
     public static void main(String[] args) {
+
         System.out.println("======================================");
-        System.out.println("   Train Consist Management App   ");
+        System.out.println(" UC2 - Add Passenger Bogies to Train ");
         System.out.println("======================================");
-        List<String> bogies = new ArrayList<>();
-        System.out.println("Train initialized successfully.");
-        System.out.println("Initial number of bogies: " + bogies.size());
+        List<String> passengerBogies = new ArrayList<>();
+        passengerBogies.add("Bogie1");
+        passengerBogies.add("Bogie2");
+        passengerBogies.add("Bogie3");
+        System.out.println("Passenger bogies added successfully.");
+        System.out.println("Current bogies: " + passengerBogies);
+        passengerBogies.remove("Bogie2");
+        boolean exists = passengerBogies.contains("Bogie1");
+        System.out.println("After removal: " + passengerBogies);
+        System.out.println("Does Bogie1 exist? " + exists);
     }
 }
